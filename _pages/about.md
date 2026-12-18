@@ -17,8 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Welcome to my homepage! I am Xiaoyang Liu (刘潇阳), a second-year M.S. student in Computer Science at Shanghai Jiao Tong University. <!-- Previously, I was working closely with Prof. [Yong-Lu Li](https://dirtyharrylyl.github.io/) and Dr. [Xinpeng Liu](https://foruck.github.io/) at [MVIG](https://www.mvig.org/) Lab, [RHOS](https://mvig-rhos.com/) Group, co-supervised by Prof. [Cewu Lu](https://www.mvig.org/) and Prof. Yong-Lu Li. My research interests primarily focused on **Human Action Understanding, Human Object Interaction and Embodied AI**. -->
-Currently, I am collaborating closely with Prof. [Yulun Zhang](https://yulunzhang.com/) in his research group. My previous research has focused on **Image Restoration, Generative Models, and Model Compression**. <span style="color:#d62728; font-weight:700;">My current research interests lie in multimodal foundation models, particularly VLM architectures, visual representation learning, and cross-modal interaction for visual understanding and reasoning. I am especially interested in how visual information is encoded, integrated, and utilized throughout multimodal reasoning. I am actively seeking research internship and collaboration opportunities in these directions. Please feel free to contact me.</span>
+I'm Xiaoyang Liu (刘潇阳), a second-year master's student in Computer Science at Shanghai Jiao Tong University, supervised by Prof. [Yulun Zhang](https://yulunzhang.com/). I'm currently a **Foundation Model Intern** at [StepFun (阶跃星辰)](https://www.stepfun.com/about). <!-- , which I joined on the recommendation of Prof. [Junchi Yan](https://thinklab.sjtu.edu.cn/). Previously, I was working closely with Prof. [Yong-Lu Li](https://dirtyharrylyl.github.io/) and Dr. [Xinpeng Liu](https://foruck.github.io/) at [MVIG](https://www.mvig.org/) Lab, [RHOS](https://mvig-rhos.com/) Group, co-supervised by Prof. [Cewu Lu](https://www.mvig.org/) and Prof. Yong-Lu Li. My research interests primarily focused on **Human Action Understanding, Human Object Interaction and Embodied AI**. -->
+
+I have experience designing and running language model pretraining experiments, collecting multimodal data, and optimizing data mixtures. I'm especially **interested in** developing more efficient attention mechanisms and exploring new model architectures and learning rules.
+
+<strong style="color:#d62728;">I'm looking for daily internships, summer internships, and research collaborations in large-scale LLM and MLLM pretraining.</strong> Please feel free to [contact me](mailto:{{ site.author.email }}).
 
 # 🔥 News
 <div class="news-scroll" role="region" aria-label="News" tabindex="0" markdown="1">
@@ -91,6 +94,10 @@ In *AAAI 2025* | [**Paper**](https://arxiv.org/abs/2412.19542) | [**Code**](http
 - "The First Challenge on Remote Sensing Infrared Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview". Kai Liu et al. In **CVPR 2026 Workshops (NTIRE)**. [[Paper]](https://arxiv.org/abs/2604.21312)
 
 ## Image Restoration
+- "PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion". Tianchen Wang\*, **Xiaoyang Liu\***, Zheng Chen\*, Zihang Xu, Yuqian Zhang, Yang Lu, Chaoyu Feng, Dongqing Zou, Yulun Zhang$\dagger$. **arXiv preprint** arXiv:2612.07246v1. [[Paper]](https://arxiv.org/abs/2612.07246v1)
+
+- "Hihaze: One-Step Diffusion for High-Resolution Real-World Image Dehazing". Zheng Chen\*, Yuchen Huang\*, **Xiaoyang Liu**, Jue Gong, Linghe Kong, Yulun Zhang$\dagger$. **arXiv preprint** arXiv:2610.25832. [[Paper]](https://arxiv.org/abs/2610.25832) [[Project]](https://github.com/zhengchen1999/Hihaze)
+
 - "One-Step Diffusion Model for Image Motion-Deblurring". **Xiaoyang Liu**, Yuquan Wang, Zheng Chen, Jiezhang Cao, He Zhang, Yulun Zhang$\dagger$, Xiaokang Yang. **arXiv preprint** arXiv:2503.06537. [[Paper]](https://arxiv.org/abs/2503.06537) [[Project]](https://github.com/xyLiu339/OSDD)
 
 - "RIFLE: Removal of Image Flicker-Banding via Latent Diffusion Enhancement". Libo Zhu\*, Zihan Zhou\*, **Xiaoyang Liu**, Weihang Zhang, Keyu Shi, Yifan Fu, Yulun Zhang$\dagger$. **NeurIPS 2026**. [[Paper]](https://arxiv.org/abs/2509.24644) [[Project]](https://github.com/libozhu03/RIFLE)
@@ -106,6 +113,7 @@ In *AAAI 2025* | [**Paper**](https://arxiv.org/abs/2412.19542) | [**Code**](http
 
 # 🎖 Honors and Awards
 - **National Scholarship** (Top 1%, Graduate Level), 2026
+- **First-Class Academic Scholarship for 2026 Master's Students**, SJTU, 2026
 - **National Scholarship** (Top 1%, Graduate Level), 2025
 - **First-Class Academic Scholarship for 2025 Master's Students**, SJTU, 2025
 - **Ye Jun & Shen Nanpeng Zhiyuan Outstanding Scholarship** (Top 1%), SJTU, 2025
@@ -128,25 +136,31 @@ In *AAAI 2025* | [**Paper**](https://arxiv.org/abs/2412.19542) | [**Code**](http
 <div class="internship-list">
   <div class="internship-item">
     <div class="internship-header">
+      <div class="industry-logo"><img src="images/stepfun-color.png" alt="StepFun logo"></div>
+      <p class="internship-title"><strong>StepFun (阶跃星辰)</strong>, Foundation Model Intern, <em>2026.09 - Present</em>.</p>
+    </div>
+    <p><strong>Multimodal Embedder</strong></p>
+    <ul style="margin-top:0.3em;">
+      <li>Trained a multimodal embedding model for images, document pages, and videos using distributed contrastive learning.</li>
+      <li>Curated multimodal datasets, mined hard negatives, and tuned sampling weights across data sources. Masked known positive pairs to avoid treating them as negatives during distributed training.</li>
+      <li>Benchmarked the model on <strong>72 tasks from MMEB</strong> and used the results to redesign training examples for image/video retrieval, temporal localization, and question answering. The final model improved <strong>Video-18 Hit@1 by 12.6 percentage points</strong> over the baseline.</li>
+    </ul>
+    <p style="margin-top:0.9em;"><strong>KV Cache Sharing in Looped Transformer Pretraining</strong></p>
+    <p>I tested whether training-free interventions on frozen models could predict how different KV cache sharing strategies would perform after pretraining from scratch. I trained multiple architectures with different random seeds, using <strong>5B tokens per run</strong>. I identified a sharing strategy that <strong>reduced the KV cache footprint and increased decoding throughput</strong> while keeping perplexity close to the baseline.</p>
+  </div>
+
+  <div class="internship-item">
+    <div class="internship-header">
       <div class="industry-logo industry-logo--wide"><img src="images/Huawei_Standard_logo.svg.png" alt="Huawei logo"></div>
       <p class="internship-title"><strong>Huawei</strong>, AI Algorithm Intern, <em>2026.07 - 2026.09</em>.</p>
     </div>
-    <ul>
+    <p><strong>Xiaoyi Smart Photo Editing</strong></p>
+    <ul style="margin-top:0.3em;">
       <li>Trained VLM understanding and editing-instruction generation modules; performed multimodal SFT on a 35B VLM with LLaMA-Factory, covering multi-source image-text data integration, LoRA fine-tuning, distributed training, and offline inference evaluation.</li>
       <li>Customized the GRPO training and reward pipeline with verl: sampled multiple editing instructions per image in parallel, generated candidate results with an image-to-image model, and optimized the policy using result-level scores fused from pose and composition reward models to align editing instructions with final image quality.</li>
       <li>Built asynchronous resource orchestration across VLMs, image-editing models, and reward models with Ray, aiohttp, vLLM, and FSDP2; developed an end-to-end optimization pipeline for content hallucination, abnormal human poses, and composition imbalance. Training was conducted on a <strong style="color:#d62728;">four-node Huawei cluster with 32 Ascend 910B NPUs</strong> in total.</li>
     </ul>
   </div>
-
-  <!-- <div class="internship-item">
-    <div class="internship-header">
-      <div class="industry-logo"><img src="images/stepfun-color.png" alt="StepFun logo"></div>
-      <p class="internship-title"><strong>StepFun</strong>, Foundation Model Intern (Incoming), <em>2026.09 expected</em>.</p>
-    </div>
-    <ul>
-      <li>Signed offer for a foundation model internship; expected to join in September 2026.</li>
-    </ul>
-  </div> -->
 </div>
 
 # 💼 Collaborative Projects
@@ -198,7 +212,7 @@ In *AAAI 2025* | [**Paper**](https://arxiv.org/abs/2412.19542) | [**Code**](http
 
 # 🤝 Service
 - **Academic Service**
-  - **Reviewer**: PRCV 2025, ICCV 2025, NeurIPS 2025, CVPR 2026, ECCV 2026, ACM MM 2026, ICLR 2027
+  - **Reviewer**: PRCV 2025, ICCV 2025, NeurIPS 2025, CVPR 2026, ECCV 2026, ACM MM 2026, ICLR 2027, CVPR 2027
   - **Volunteer**, 1st China Embodied Intelligence Conference, 2024.03
 
 - **Student Leadership**
